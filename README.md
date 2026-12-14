@@ -69,7 +69,7 @@ Then open <http://localhost:8000>.
 4. Choose the `main` branch and the `/ (root)` folder, then save.
 5. After a minute your desktop is live at `https://<your-username>.github.io/PixelOS/`.
 
-## 🗂 Project structure
+##  Project structure
 
 ```text
 PixelOS/
@@ -174,6 +174,6 @@ Released under the [MIT License](LICENSE).
 
 <div align="center">
 
-Made with 💾 and a lot of 3D bevels.
+Made with love and a lot of 3D bevels ;)
 
 </div>
