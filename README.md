@@ -4,6 +4,7 @@
 
 **A Windows 98 style desktop that runs entirely in your browser.**
 No frameworks. No build step. No server. Just HTML, CSS and JavaScript.
+>>>>[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_PixelOS-008080?style=for-the-badge)](https://lakshyadeep-glitch.github.io/PixelOS/)
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-1084d0?style=for-the-badge)
 ![Vanilla JS](https://img.shields.io/badge/vanilla-JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)
