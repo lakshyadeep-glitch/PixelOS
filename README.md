@@ -154,7 +154,7 @@ In your browser's `localStorage`, under the key `pixelos.fs`. Clearing site data
 No, except for the Browser app when you visit real websites.
 </details>
 
-## 🗺 Roadmap
+##  Roadmap
 
 - [ ] Drag and drop files between folders
 - [ ] Right-click menu on the desktop and in the explorer
