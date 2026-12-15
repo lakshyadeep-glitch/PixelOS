@@ -18,32 +18,32 @@ No frameworks. No build step. No server. Just HTML, CSS and JavaScript.
 
 ---
 
-## ✨ What is PixelOS?
+##  What is PixelOS?
 
 PixelOS is a tiny retro operating system made of web pages. You get a teal desktop, a taskbar with a Start menu, and real draggable windows. You can make folders, write files, browse a page, draw a picture, and play a game. Everything you save stays in your browser, so it is still there when you come back.
 
 It is a fun project to read, hack on, and learn from: the whole thing is a few hundred lines of plain JavaScript.
 
-## 🧰 Features
+##  Features
 
 | | App | What it does |
 | :---: | --- | --- |
-| 💻 | **My Computer** | File explorer with folders, New Folder, New File, Delete and Up |
-| 📝 | **Notepad** | Edit text files with Save and Save As (Ctrl+S works too) |
-| 🌐 | **Browser** | Address bar, back and forward, a start page, and real websites in a frame |
-| 🧮 | **Calculator** | Button grid with `+ - * / % ^` |
-| 🎨 | **Paint** | Color palette, thin and thick brush, Clear |
-| 🐍 | **Snake** | Arrow keys, WASD, or swipe on a phone |
+| c | **My Computer** | File explorer with folders, New Folder, New File, Delete and Up |
+| n | **Notepad** | Edit text files with Save and Save As (Ctrl+S works too) |
+| b | **Browser** | Address bar, back and forward, a start page, and real websites in a frame |
+| c | **Calculator** | Button grid with `+ - * / % ^` |
+| p | **Paint** | Color palette, thin and thick brush, Clear |
+| s | **Snake** | Arrow keys, WASD, or swipe on a phone |
 
 **Desktop features**
 
-- 🪟 Draggable windows with minimize, maximize and close
-- 📌 Taskbar with one button per open window
-- 🚀 Start menu and a classic Shut Down screen
-- 💾 Files saved in your browser with `localStorage`
-- 📱 Works on desktop and on phones
+-  Draggable windows with minimize, maximize and close
+-  Taskbar with one button per open window
+-  Start menu and a classic Shut Down screen
+-  Files saved in your browser with `localStorage`
+-  Works on desktop and on phones
 
-## 🚀 Quick start
+##  Quick start
 
 You do not need to install anything.
 
@@ -61,7 +61,7 @@ python3 -m http.server 8000
 
 Then open <http://localhost:8000>.
 
-## 🌍 Deploy with GitHub Pages
+##  Deploy with GitHub Pages
 
 1. Push this folder to a GitHub repository.
 2. Go to **Settings → Pages**.
@@ -69,7 +69,7 @@ Then open <http://localhost:8000>.
 4. Choose the `main` branch and the `/ (root)` folder, then save.
 5. After a minute your desktop is live at `https://<your-username>.github.io/PixelOS/`.
 
-## 🗂 Project structure
+## Project structure
 
 ```text
 PixelOS/
@@ -84,7 +84,7 @@ PixelOS/
 └── .gitignore
 ```
 
-## 🧠 How it works
+##  How it works
 
 ```mermaid
 flowchart LR
@@ -110,19 +110,19 @@ flowchart LR
 3. **Apps**: `explorer()`, `notepad()`, `browser()`, `calc()`, `paint()` and `snake()`.
 4. **Desktop**: icons, Start menu, clock, boot and shut down.
 
-## 🧩 Add your own app
+##  Add your own app
 
 Write a function that calls `open()`, then add it to the `APPS` list.
 
 ```js
 function hello(){
-  open({title:'Hello', icon:'👋', w:300, h:200, build:function(body, win){
+  open({title:'Hello', icon:'', w:300, h:200, build:function(body, win){
     el('div', '', body, 'Hello from my app!');
   }});
 }
 
 // Add it to the APPS list near the bottom of the file:
-// ['Hello', '👋', hello]
+// ['Hello', '', hello]
 ```
 
 Helpers you can use:
@@ -134,7 +134,7 @@ Helpers you can use:
 | `note(message)` | Shows a message box |
 | `dlg(title, msg, input, buttons, callback)` | Shows a dialog with buttons |
 
-## ❓ FAQ
+##  FAQ
 
 <details>
 <summary><b>Why is a website blank in the Browser app?</b></summary>
@@ -154,7 +154,7 @@ In your browser's `localStorage`, under the key `pixelos.fs`. Clearing site data
 No, except for the Browser app when you visit real websites.
 </details>
 
-## 🗺 Roadmap
+##  Roadmap
 
 - [ ] Drag and drop files between folders
 - [ ] Right-click menu on the desktop and in the explorer
@@ -164,16 +164,16 @@ No, except for the Browser app when you visit real websites.
 - [ ] Terminal app
 - [ ] Browser tabs and bookmarks
 
-## 🤝 Contributing
+##  Contributing
 
 Ideas and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
 
-## 📄 License
+##  License
 
 Released under the [MIT License](LICENSE).
 
 <div align="center">
 
-Made with 💾 and a lot of 3D bevels.
+Made with LOVE and a lot of 3D bevels.
 
 </div>
